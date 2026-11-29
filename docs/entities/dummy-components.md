@@ -1,4 +1,4 @@
----
+ ---
 title: Dummy Components
 category: Documentation
 mentions:
